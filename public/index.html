@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión de Turnos</title>
+    
+    <!-- Import Map para usar React moderno sin Vite/Webpack -->
+          <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@18.2.0",
+        "react/jsx-runtime": "https://esm.sh/react@18.2.0/jsx-runtime",
+        "react-dom": "https://esm.sh/react-dom@18.2.0?deps=react@18.2.0",
+        "react-dom/client": "https://esm.sh/react-dom@18.2.0/client?deps=react@18.2.0",
+        "react-router-dom": "https://esm.sh/react-router-dom@6.8.1?deps=react@18.2.0,react-dom@18.2.0"
+      }
+    }
+    </script>
+
+    <!-- Babel para compilar JSX -->
+    <script src="https://cdn.jsdelivr.net/npm/@babel/standalone/babel.min.js"></script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="root"></div>
+
+    <!-- Nuestro JavaScript como módulo -->
+    <script type="text/babel" data-type="module" src="app.js"></script>
+</body>
+</html>
